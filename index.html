@@ -1,419 +1,91 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Professional portfolio of Md. Rabiul Islam, Field Officer and experienced professional.">
+<meta name="description" content="Professional portfolio of Md. Rabiul Islam, Field Officer at GUK.">
 <title>Md. Rabiul Islam | Professional Portfolio</title>
-
 <style>
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  scroll-behavior: smooth;
-}
-
-body {
-  font-family: Arial, Helvetica, sans-serif;
-  background: #f4f7fc;
-  color: #263247;
-  line-height: 1.7;
-}
-
-header {
-  background: linear-gradient(135deg,#102b4e,#17649a);
-  color: white;
-  text-align: center;
-  padding: 65px 20px;
-}
-
-.profile {
-  width: 125px;
-  height: 125px;
-  margin: auto;
-  border: 4px solid white;
-  border-radius: 50%;
-  background: #dbeafe;
-  color: #12385f;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 38px;
-  font-weight: bold;
-}
-
-header h1 {
-  font-size: 34px;
-  margin-top: 15px;
-}
-
-header p {
-  color: #e3efff;
-  font-size: 17px;
-}
-
-.tag {
-  display: inline-block;
-  margin-top: 15px;
-  padding: 7px 18px;
-  border: 1px solid #ffffff80;
-  border-radius: 30px;
-}
-
-nav {
-  background: white;
-  padding: 16px 10px;
-  text-align: center;
-  position: sticky;
-  top: 0;
-  z-index: 10;
-  box-shadow: 0 3px 12px #00000012;
-}
-
-nav a {
-  text-decoration: none;
-  color: #17466e;
-  font-weight: bold;
-  margin: 7px 10px;
-  display: inline-block;
-  font-size: 14px;
-}
-
-nav a:hover {
-  color: #1685c5;
-}
-
-.container {
-  max-width: 950px;
-  margin: 35px auto;
-  padding: 0 18px;
-}
-
-section {
-  background: white;
-  padding: 28px;
-  margin-bottom: 24px;
-  border-radius: 14px;
-  box-shadow: 0 4px 18px #102b4e0d;
-}
-
-h2 {
-  color: #164b78;
-  font-size: 23px;
-  border-bottom: 2px solid #e5edf5;
-  padding-bottom: 10px;
-  margin-bottom: 20px;
-}
-
-h3 {
-  color: #173f68;
-  font-size: 18px;
-}
-
-.entry {
-  padding: 5px 0 17px 17px;
-  margin-bottom: 16px;
-  border-left: 3px solid #2485bb;
-}
-
-.entry p {
-  color: #566477;
-}
-
-.date {
-  color: #1680b5 !important;
-  font-weight: bold;
-}
-
-.skills {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-}
-
-.skills span {
-  background: #eaf3fc;
-  color: #174b78;
-  padding: 8px 14px;
-  border-radius: 25px;
-  font-size: 14px;
-}
-
-table {
-  width: 100%;
-  border-collapse: collapse;
-  margin-top: 12px;
-  font-size: 14px;
-}
-
-th, td {
-  border: 1px solid #dce5ee;
-  padding: 11px;
-  text-align: left;
-}
-
-th {
-  background: #eaf2fa;
-  color: #17466e;
-}
-
-ul {
-  padding-left: 22px;
-}
-
-.contact a {
-  color: #1474ad;
-  text-decoration: none;
-}
-
-footer {
-  background: #102b4e;
-  color: white;
-  text-align: center;
-  padding: 30px 15px;
-}
-
-footer p {
-  color: #d6e5f5;
-}
-
-@media(max-width:600px) {
-  header h1 {font-size: 27px;}
-  section {padding: 20px;}
-  nav a {font-size: 12px;margin: 5px;}
-  table {font-size: 12px;}
-  th,td {padding: 7px;}
-}
+:root{--navy:#102a43;--blue:#1769aa;--pale:#eef5fb;--ink:#243b53;--muted:#627d98;--white:#fff}
+*{box-sizing:border-box} html{scroll-behavior:smooth}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#f7f9fc;line-height:1.65}
+header{background:linear-gradient(135deg,#102a43,#1769aa);color:white;padding:58px 22px 52px}
+.wrap{max-width:1000px;margin:auto}
+nav{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap;margin-bottom:48px}
+.brand{font-weight:700;letter-spacing:.3px}
+nav a{color:#eaf4ff;text-decoration:none;margin-left:18px;font-size:.94rem}
+.hero{display:flex;align-items:center;gap:30px}.hero-copy{flex:1}.profile-photo{width:170px;height:210px;object-fit:cover;object-position:center top;border:4px solid rgba(255,255,255,.85);border-radius:18px;box-shadow:0 8px 24px rgba(0,0,0,.22)}.hero h1{font-size:clamp(2.1rem,5vw,3.5rem);line-height:1.1;margin:0 0 12px}
+.hero .role{font-size:1.2rem;color:#d7eaff;margin:0 0 16px}
+.hero p{max-width:680px;color:#edf5fc;margin:0}
+.tag{display:inline-block;margin-top:22px;padding:7px 14px;border:1px solid #a9cdec;border-radius:30px;color:#fff;font-size:.9rem}
+main{padding:34px 22px 60px}
+section{background:white;border:1px solid #e5edf5;border-radius:16px;padding:26px 28px;margin:18px 0;box-shadow:0 6px 22px rgba(16,42,67,.045)}
+h2{color:var(--navy);font-size:1.35rem;margin:0 0 16px;padding-bottom:9px;border-bottom:2px solid var(--pale)}
+p{margin:8px 0}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.item{background:var(--pale);padding:14px 16px;border-radius:10px}
+.item strong{display:block;color:var(--navy)}
+ul{padding-left:21px;margin:8px 0}
+li{margin:5px 0}
+.skills{display:flex;flex-wrap:wrap;gap:10px}
+.skills span{background:var(--pale);color:var(--navy);padding:8px 13px;border-radius:30px;font-size:.94rem}
+a.email{color:var(--blue);font-weight:700;text-decoration:none;overflow-wrap:anywhere}
+footer{text-align:center;padding:24px;color:var(--muted);font-size:.9rem}
+@media(max-width:620px){.hero{flex-direction:column-reverse;align-items:flex-start;gap:22px}.profile-photo{width:135px;height:175px}nav{margin-bottom:34px}nav a{margin:0 12px 0 0}.grid{grid-template-columns:1fr}section{padding:22px 19px}.hero h1{font-size:2.35rem}}
 </style>
 </head>
-
 <body>
-
 <header>
-  <div class="profile">RI</div>
-  <h1>Md. Rabiul Islam</h1>
-  <p>Field Officer | Professional Executive</p>
-  <p>Community Development | Communication | Graphic Design</p>
-  <div class="tag">Professional Portfolio & Resume</div>
+  <div class="wrap">
+    <nav>
+      <div class="brand">PROFESSIONAL PORTFOLIO</div>
+      <div><a href="#about">About</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div>
+    </nav>
+    <div class="hero">
+      <div class="hero-copy">
+      <h1>Md. Rabiul Islam</h1>
+      <p class="role">Field Officer | GUK (Gram Unnayan Karma)</p>
+      <p>Dedicated field-level professional with experience in community-focused organizational work and a background in social science.</p>
+      <span class="tag">Professional Profile</span>
+      </div>
+      <img class="profile-photo" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAgAAAQABAAD/2wBDAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDL/2wBDAQkJCQwLDBgNDRgyIRwhMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjL/wAARCAGTATgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD3+iiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiq5nWGRY5WA3HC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" alt="Md. Rabiul Islam profile photo">
+    </div>
+  </div>
 </header>
-
-<nav>
-  <a href="#about">About</a>
-  <a href="#education">Education</a>
-  <a href="#experience">Experience</a>
-  <a href="#skills">Skills</a>
-  <a href="#training">Training</a>
-  <a href="#contact">Contact</a>
-</nav>
-
-<div class="container">
-
-<section id="about">
-  <h2>About Me</h2>
-  <p>
-    I am Md. Rabiul Islam, a dedicated, hardworking and
-    self-motivated professional with academic qualifications
-    in Social Science and Agriculture. I have professional
-    experience in field operations, organizational activities,
-    executive responsibilities and customer service.
-  </p>
-  <br>
-  <p>
-    I am interested in working in a dynamic, challenging,
-    creative and service-oriented organization where I can
-    utilize my academic knowledge, professional experience
-    and interpersonal skills to contribute to organizational
-    growth and development.
-  </p>
-</section>
-
-<section>
-  <h2>Career Objective</h2>
-  <p>
-    To build a successful career in a dynamic and challenging
-    organization where I can apply my academic knowledge,
-    professional expertise, creativity and problem-solving
-    abilities while contributing to organizational success.
-  </p>
-</section>
-
-<section>
-  <h2>Career Summary</h2>
-  <p>
-    Experienced professional with a background in field-level
-    operations and executive positions. Skilled in teamwork,
-    interpersonal communication, analytical thinking,
-    customer service and problem-solving. A quick learner
-    who is committed to professional development and
-    organizational excellence.
-  </p>
-</section>
-
-<section id="education">
-  <h2>Academic Qualifications</h2>
-
-  <div class="entry">
-    <h3>Bachelor of Social Science (Degree)</h3>
-    <p>Bangladesh Open University (BOU)</p>
-    <p>Location: Gaibandha, Bangladesh</p>
-    <p>Year of Passing: 2020</p>
-    <p>Result: CGPA 2.96 out of 4.00</p>
-  </div>
-
-  <div class="entry">
-    <h3>Diploma in Agriculture</h3>
-    <p>Agriculture Training Institute, Gaibandha</p>
-    <p>Board: Bangladesh Technical Education Board</p>
-    <p>Year of Passing: 2017</p>
-    <p>Result: GPA 3.68 out of 4.00</p>
-  </div>
-
-  <div class="entry">
-    <h3>Secondary School Certificate (SSC)</h3>
-    <p>Laxamipure School & College</p>
-    <p>Group: Science</p>
-    <p>Board: Dinajpur</p>
-    <p>Year of Passing: 2013</p>
-    <p>Result: GPA 4.31 out of 5.00</p>
-  </div>
-</section>
-
-<section id="experience">
-  <h2>Professional Experience</h2>
-
-  <div class="entry">
-    <h3>Field Officer</h3>
-    <p><strong>Gram Unnayan Karma (GUK)</strong></p>
-    <p class="date">November 2026 – Present</p>
-    <p>Shimlabazar Branch, Ranbagha Bazar,
-    Ranbagha, Nandigram, Bogura.</p>
-    <p>Current professional position.</p>
-  </div>
-
-  <div class="entry">
-    <h3>Senior Executive Officer</h3>
-    <p><strong>Perfect Pixel</strong></p>
-    <p class="date">February 2023 – September 2026</p>
-    <p>Gaibandha Sadar, Gaibandha.</p>
-    <p>Successfully completed the employment period.</p>
-  </div>
-
-  <div class="entry">
-    <h3>Executive Officer</h3>
-    <p><strong>Pixel Experts LTD</strong></p>
-    <p class="date">February 2021 – February 2023</p>
-    <p>Gaibandha Sadar, Gaibandha.</p>
-    <p>Successfully completed the employment period.</p>
-  </div>
-
-  <div class="entry">
-    <h3>Executive Officer</h3>
-    <p><strong>Outsource Experts LTD</strong></p>
-    <p class="date">August 2018 – January 2021</p>
-    <p>Gaibandha Sadar, Gaibandha.</p>
-    <p>Successfully completed the employment period.</p>
-  </div>
-</section>
-
-<section id="skills">
-  <h2>Special Skills & Competencies</h2>
-  <div class="skills">
-    <span>Teamwork</span>
-    <span>Leadership</span>
-    <span>Communication</span>
-    <span>Analytical Ability</span>
-    <span>Customer Service</span>
-    <span>Critical Thinking</span>
-    <span>Problem Solving</span>
-    <span>Self Motivation</span>
-    <span>Quick Learning</span>
-    <span>Time Management</span>
-    <span>Field Operations</span>
-    <span>Interpersonal Skills</span>
-  </div>
-</section>
-
-<section>
-  <h2>Computer Skills</h2>
-  <div class="entry">
-    <h3>Operating System</h3>
-    <p>Microsoft Windows</p>
-  </div>
-  <div class="entry">
-    <h3>MS Office Package</h3>
-    <p>Microsoft Word and Microsoft Excel</p>
-  </div>
-</section>
-
-<section>
-  <h2>Language Skills</h2>
-  <ul>
-    <li>Bangla – Fluent in Reading, Writing and Speaking.</li>
-    <li>English – Fluent in Reading, Writing and Speaking.</li>
-  </ul>
-</section>
-
-<section id="training">
-  <h2>Training & Professional Development</h2>
-  <div class="entry">
-    <h3>Computer Training</h3>
-    <p>Training Topic: Computer Office Application</p>
-    <p>Institute: Gaibandha Technical Training Centre</p>
-    <p>Location: Gaibandha, Bangladesh</p>
-    <p>Year: 2017</p>
-    <p>Duration: 6 Months</p>
-  </div>
-</section>
-
-<section>
-  <h2>Hobbies & Interests</h2>
-  <div class="skills">
-    <span>Reading Books</span>
-    <span>Travelling</span>
-    <span>Listening to Music</span>
-    <span>Playing Chess</span>
-    <span>Solving Puzzles</span>
-    <span>Cooking & Baking</span>
-    <span>Learning New Things</span>
-  </div>
-</section>
-
-<section id="contact" class="contact">
-  <h2>Contact Information</h2>
-  <p><strong>Name:</strong> Md. Rabiul Islam</p>
-  <p><strong>Location:</strong> Gaibandha, Bangladesh</p>
-  <p><strong>Email:</strong>
-    <a href="mailto:irabiul962@gmail.com">
-      irabiul962@gmail.com
-    </a>
-  </p>
-  <p><strong>GitHub:</strong>
-    <a href="https://github.com/Rabiul-hub" target="_blank">
-      Rabiul-hub
-    </a>
-  </p>
-</section>
-
-<section>
-  <h2>Declaration</h2>
-  <p>
-    I hereby declare that the information presented in
-    this professional portfolio is true and correct
-    to the best of my knowledge.
-  </p>
-  <br>
-  <p><strong>Md. Rabiul Islam</strong></p>
-</section>
-
-</div>
-
-<footer>
-  <h3>Md. Rabiul Islam</h3>
-  <p>Professional Portfolio</p>
-  <p>© 2026 All Rights Reserved.</p>
-</footer>
-
+<main class="wrap">
+  <section id="about">
+    <h2>Professional Profile</h2>
+    <p>I am Md. Rabiul Islam, currently working as a Field Officer at GUK (Gram Unnayan Karma). I hold a Bachelor of Social Science (BSS) degree from Bangladesh Open University. I am interested in community development and professional growth, and I bring computer and communication skills to my work.</p>
+  </section>
+  <section id="experience">
+    <h2>Work Experience</h2>
+    <div class="item">
+      <strong>Field Officer</strong>
+      <div>GUK (Gram Unnayan Karma)</div>
+      <div>02 November 2026 – Present</div>
+    </div>
+  </section>
+  <section id="education">
+    <h2>Educational Qualification</h2>
+    <div class="item">
+      <strong>Bachelor of Social Science (BSS)</strong>
+      <div>Bangladesh Open University</div>
+      <div>Gaibandha, Bangladesh · 2020</div>
+    </div>
+  </section>
+  <section id="skills">
+    <h2>Skills &amp; Competencies</h2>
+    <div class="skills">
+      <span>Microsoft Word</span><span>Microsoft Excel</span><span>Microsoft PowerPoint</span>
+      <span>Internet Browsing</span><span>Email Communication</span><span>English – Intermediate</span>
+    </div>
+  </section>
+  <section id="contact">
+    <h2>Contact</h2>
+    <p><strong>Email:</strong> <a class="email" href="mailto:Irabiul962@gmail.com">Irabiul962@gmail.com</a></p>
+    <p><strong>Location:</strong> Gaibandha, Bangladesh</p>
+  </section>
+</main>
+<footer>© 2026 Md. Rabiul Islam · Professional Portfolio</footer>
 </body>
 </html>
